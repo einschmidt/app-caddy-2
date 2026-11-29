@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   workflows:
-    uses: einschmidt/workflows/.github/workflows/labels.yaml@6a57fef88f7f2a778a99121a5f66a2c840c0d47f # v0.1.2
+    uses: einschmidt/workflows/.github/workflows/labels.yaml@cfbd8c6b70857e1f937c8de95d77d83d1881943c # v0.1.3

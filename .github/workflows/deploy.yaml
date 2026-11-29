@@ -20,13 +20,13 @@ jobs:
       contents: read
       packages: read
       security-events: write
-    uses: einschmidt/workflows/.github/workflows/app-ci.yaml@6a57fef88f7f2a778a99121a5f66a2c840c0d47f # v0.1.2
+    uses: einschmidt/workflows/.github/workflows/app-ci.yaml@cfbd8c6b70857e1f937c8de95d77d83d1881943c # v0.1.3
 
   deploy:
     needs: ci
     permissions:
       contents: read
       packages: write
-    uses: einschmidt/workflows/.github/workflows/app-deploy.yaml@6a57fef88f7f2a778a99121a5f66a2c840c0d47f # v0.1.2
+    uses: einschmidt/workflows/.github/workflows/app-deploy.yaml@cfbd8c6b70857e1f937c8de95d77d83d1881943c # v0.1.3
     secrets:
       DISPATCH_TOKEN: ${{ secrets.DISPATCH_TOKEN }}
